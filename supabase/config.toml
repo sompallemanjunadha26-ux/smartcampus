@@ -1,0 +1,10 @@
+project_id = "gebcmkierjvoejfjhedm"
+
+[functions.generate-quiz]
+verify_jwt = false
+
+[functions.send-absent-alerts]
+verify_jwt = false
+
+[functions.send-absent-email]
+verify_jwt = false
